@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/kevinsotka/Meatbag_Labs/**)",
+      "Bash(npx --yes create-next-app@latest _scaffold_tmp --ts --tailwind --app --eslint --no-src-dir --import-alias \"@/*\" --use-npm --yes)"
+    ]
+  }
+}
